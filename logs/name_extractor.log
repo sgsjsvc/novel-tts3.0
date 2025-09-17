@@ -1,0 +1,14 @@
+2025-09-14 20:27:11,307 - tools.extract_character_names - INFO - extract_character_names.py:73 - extract_names_from_txt - 开始从文件提取人物名称: D:\AnLin\Desktop\novel-tts2.0\output\generated_story\练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)\第1章练气抢婚大帝？你觉得你很幽默？（求收藏推荐）.txt
+2025-09-14 20:27:11,307 - tools.extract_character_names - INFO - extract_character_names.py:93 - extract_names_from_txt - 文件读取完成，共找到 10 个角色。
+2025-09-14 20:27:11,564 - tools.extract_character_names - INFO - extract_character_names.py:104 - extract_names_from_txt - 已存在 Excel 文件: output\character_names\练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)\练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹).xlsx，将追加新角色
+2025-09-14 20:27:11,566 - tools.extract_character_names - DEBUG - extract_character_names.py:116 - extract_names_from_txt - 角色 李战 已存在 Excel 中，跳过
+2025-09-14 20:27:11,566 - tools.extract_character_names - DEBUG - extract_character_names.py:116 - extract_names_from_txt - 角色 叶不凡 已存在 Excel 中，跳过
+2025-09-14 20:27:11,566 - tools.extract_character_names - DEBUG - extract_character_names.py:116 - extract_names_from_txt - 角色 角色 已存在 Excel 中，跳过
+2025-09-14 20:27:11,566 - tools.extract_character_names - DEBUG - extract_character_names.py:116 - extract_names_from_txt - 角色 李玄 已存在 Excel 中，跳过
+2025-09-14 20:27:11,566 - tools.extract_character_names - DEBUG - extract_character_names.py:116 - extract_names_from_txt - 角色 宾客 已存在 Excel 中，跳过
+2025-09-14 20:27:11,566 - tools.extract_character_names - DEBUG - extract_character_names.py:116 - extract_names_from_txt - 角色 苏婉 已存在 Excel 中，跳过
+2025-09-14 20:27:11,567 - tools.extract_character_names - DEBUG - extract_character_names.py:116 - extract_names_from_txt - 角色 苏家人 已存在 Excel 中，跳过
+2025-09-14 20:27:11,567 - tools.extract_character_names - DEBUG - extract_character_names.py:116 - extract_names_from_txt - 角色 苏笑 已存在 Excel 中，跳过
+2025-09-14 20:27:11,567 - tools.extract_character_names - DEBUG - extract_character_names.py:116 - extract_names_from_txt - 角色 太龙宗主 已存在 Excel 中，跳过
+2025-09-14 20:27:11,567 - tools.extract_character_names - DEBUG - extract_character_names.py:116 - extract_names_from_txt - 角色 李家人 已存在 Excel 中，跳过
+2025-09-14 20:27:11,589 - tools.extract_character_names - INFO - extract_character_names.py:126 - extract_names_from_txt - ✅ 已写入 Excel 文件: output\character_names\练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)\练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹).xlsx，新增 0 条记录

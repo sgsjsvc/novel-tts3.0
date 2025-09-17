@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pkill -f \"python main.py\")",
+      "Bash(git checkout -- tools/templates/admin.html)",
+      "Bash(python main.py)",
+      "Bash(python -m py_compile tools/gemini_service.py)",
+      "Bash(python test_batch_query.py)",
+      "Bash(python test_api_endpoint.py)",
+      "Bash(python simple_test.py)",
+      "Bash(taskkill /F /IM python.exe)",
+      "Bash(netstat -ano)",
+      "Bash(findstr :8080)",
+      "Bash(curl -X GET \"http://localhost:8080/\")",
+      "Bash(python -m py_compile tools/api.py)",
+      "Bash(python -m py_compile tools/character_db.py)",
+      "Bash(python -m py_compile tools/templates/admin.html)",
+      "Bash(python:*)",
+      "Bash(del:*)",
+      "Bash(curl -X GET \"http://127.0.0.1:8000/health\")",
+      "Bash(curl:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

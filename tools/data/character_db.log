@@ -1,0 +1,288 @@
+2025-09-17 20:22:36,019 - tools.character_db - INFO - character_db.py:87 - init_database - 角色数据库初始化完成
+2025-09-17 20:22:36,866 - tools.character_db - INFO - character_db.py:87 - init_database - 角色数据库初始化完成
+2025-09-17 20:43:18,231 - tools.character_db - INFO - character_db.py:87 - init_database - 角色数据库初始化完成
+2025-09-17 20:43:19,087 - tools.character_db - INFO - character_db.py:87 - init_database - 角色数据库初始化完成
+2025-09-17 20:47:53,202 - tools.character_db - INFO - character_db.py:87 - init_database - 角色数据库初始化完成
+2025-09-17 20:47:54,010 - tools.character_db - INFO - character_db.py:87 - init_database - 角色数据库初始化完成
+2025-09-17 20:49:09,946 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-「博士」_ZH
+2025-09-17 20:49:09,947 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-「女士」_ZH
+2025-09-17 20:49:09,947 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-「队长」_ZH
+2025-09-17 20:49:09,947 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-七七_ZH
+2025-09-17 20:49:09,947 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-久岐忍_ZH
+2025-09-17 20:49:09,947 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-九条裟罗_ZH
+2025-09-17 20:49:09,947 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-云堇_ZH
+2025-09-17 20:49:09,947 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-五郎_ZH
+2025-09-17 20:49:09,947 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-伊安珊_ZH
+2025-09-17 20:49:09,947 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-优菈_ZH
+2025-09-17 20:49:09,947 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-克洛琳德_ZH
+2025-09-17 20:49:09,947 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-八重神子_ZH
+2025-09-17 20:49:09,947 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-凝光_ZH
+2025-09-17 20:49:09,947 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-凯亚_ZH
+2025-09-17 20:49:09,947 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-刻晴_ZH
+2025-09-17 20:49:09,947 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-千织_ZH
+2025-09-17 20:49:09,947 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-卡维_ZH
+2025-09-17 20:49:09,948 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-卡齐娜_ZH
+2025-09-17 20:49:09,948 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-可莉_ZH
+2025-09-17 20:49:09,948 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-哲平_ZH
+2025-09-17 20:49:09,948 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-嘉明_ZH
+2025-09-17 20:49:09,948 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-坎蒂丝_ZH
+2025-09-17 20:49:09,948 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-埃洛伊_ZH
+2025-09-17 20:49:09,948 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-基尼奇_ZH
+2025-09-17 20:49:09,948 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-夏沃蕾_ZH
+2025-09-17 20:49:09,948 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-夏洛蒂_ZH
+2025-09-17 20:49:09,948 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-多莉_ZH
+2025-09-17 20:49:09,948 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-夜兰_ZH
+2025-09-17 20:49:09,948 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-大慈树王_ZH
+2025-09-17 20:49:09,948 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-妮露_ZH
+2025-09-17 20:49:09,948 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-娜维娅_ZH
+2025-09-17 20:49:09,948 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-安柏_ZH
+2025-09-17 20:49:09,948 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-宵宫_ZH
+2025-09-17 20:49:09,948 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-希格雯_ZH
+2025-09-17 20:49:09,948 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-希诺宁_ZH
+2025-09-17 20:49:09,948 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-恰斯卡_ZH
+2025-09-17 20:49:09,948 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-托马_ZH
+2025-09-17 20:49:09,949 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-提纳里_ZH
+2025-09-17 20:49:09,949 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-旁白_ZH
+2025-09-17 20:49:09,949 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-早柚_ZH
+2025-09-17 20:49:09,949 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-林尼_ZH
+2025-09-17 20:49:09,949 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-枫原万叶_ZH
+2025-09-17 20:49:09,949 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-柯莱_ZH
+2025-09-17 20:49:09,949 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-梦见月瑞希_ZH
+2025-09-17 20:49:09,949 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-欧洛伦_ZH
+2025-09-17 20:49:09,949 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-欧菲妮_ZH
+2025-09-17 20:49:09,949 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-派蒙_ZH
+2025-09-17 20:49:09,949 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-流浪者_ZH
+2025-09-17 20:49:09,949 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-温迪_ZH
+2025-09-17 20:49:09,949 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-烟绯_ZH
+2025-09-17 20:49:09,949 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-玛拉妮_ZH
+2025-09-17 20:49:09,950 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-玛薇卡_ZH
+2025-09-17 20:49:09,950 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-珊瑚宫心海_ZH
+2025-09-17 20:49:09,950 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-珐露珊_ZH
+2025-09-17 20:49:09,950 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-班尼特_ZH
+2025-09-17 20:49:09,950 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-琳妮特_ZH
+2025-09-17 20:49:09,950 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-琴_ZH
+2025-09-17 20:49:09,950 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-瑶瑶_ZH
+2025-09-17 20:49:09,950 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-甘雨_ZH
+2025-09-17 20:49:09,950 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-申鹤_ZH
+2025-09-17 20:49:09,950 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-白术_ZH
+2025-09-17 20:49:09,950 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-神里绫人_ZH
+2025-09-17 20:49:09,950 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-神里绫华_ZH
+2025-09-17 20:49:09,950 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-空_ZH
+2025-09-17 20:49:09,950 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-纳西妲_ZH
+2025-09-17 20:49:09,950 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-绮良良_ZH
+2025-09-17 20:49:09,950 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-胡桃_ZH
+2025-09-17 20:49:09,950 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-艾尔海森_ZH
+2025-09-17 20:49:09,950 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-艾梅莉埃_ZH
+2025-09-17 20:49:09,951 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-艾莉丝_ZH
+2025-09-17 20:49:09,951 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-芙卡洛斯_ZH
+2025-09-17 20:49:09,951 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-芙宁娜_ZH
+2025-09-17 20:49:09,951 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-芭芭拉_ZH
+2025-09-17 20:49:09,951 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-茜特菈莉_ZH
+2025-09-17 20:49:09,951 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-荒泷一斗_ZH
+2025-09-17 20:49:09,951 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-荧_ZH
+2025-09-17 20:49:09,951 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-莫娜_ZH
+2025-09-17 20:49:09,951 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-莱欧斯利_ZH
+2025-09-17 20:49:09,951 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-菲米尼_ZH
+2025-09-17 20:49:09,951 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-行秋_ZH
+2025-09-17 20:49:09,951 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-诺艾尔_ZH
+2025-09-17 20:49:09,951 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-赛索斯_ZH
+2025-09-17 20:49:09,951 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-赛诺_ZH
+2025-09-17 20:49:09,951 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-达达利亚_ZH
+2025-09-17 20:49:09,951 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-迪卢克_ZH
+2025-09-17 20:49:09,951 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-那维莱特_ZH
+2025-09-17 20:49:09,951 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-重云_ZH
+2025-09-17 20:49:09,951 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-钟离_ZH
+2025-09-17 20:49:09,951 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-闲云_ZH
+2025-09-17 20:49:09,951 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-阿蕾奇诺_ZH
+2025-09-17 20:49:09,951 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-阿贝多_ZH
+2025-09-17 20:49:09,952 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-雷泽_ZH
+2025-09-17 20:49:09,952 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-雷电将军_ZH
+2025-09-17 20:49:09,952 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-魈_ZH
+2025-09-17 20:49:09,952 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 原神-中文-鹿野院平藏_ZH
+2025-09-17 20:49:09,952 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 星穹铁道-中文-三月七_ZH
+2025-09-17 20:49:09,952 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 星穹铁道-中文-丹恒_ZH
+2025-09-17 20:49:09,952 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 星穹铁道-中文-云璃_ZH
+2025-09-17 20:49:09,953 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 星穹铁道-中文-停云_ZH
+2025-09-17 20:49:09,953 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 星穹铁道-中文-刃_ZH
+2025-09-17 20:49:09,953 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 星穹铁道-中文-加拉赫_ZH
+2025-09-17 20:49:09,953 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 星穹铁道-中文-卡芙卡_ZH
+2025-09-17 20:49:09,953 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 星穹铁道-中文-大黑塔_ZH
+2025-09-17 20:49:09,953 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 星穹铁道-中文-希儿_ZH
+2025-09-17 20:49:09,953 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 星穹铁道-中文-忘归人_ZH
+2025-09-17 20:49:09,953 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 星穹铁道-中文-星期日_ZH
+2025-09-17 20:49:09,953 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 星穹铁道-中文-景元_ZH
+2025-09-17 20:49:09,953 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 星穹铁道-中文-流萤_ZH
+2025-09-17 20:49:09,953 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 星穹铁道-中文-灵砂_ZH
+2025-09-17 20:49:09,953 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 星穹铁道-中文-白厄_ZH
+2025-09-17 20:49:09,953 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 星穹铁道-中文-白露_ZH
+2025-09-17 20:49:09,953 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 星穹铁道-中文-真理医生_ZH
+2025-09-17 20:49:09,953 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 星穹铁道-中文-知更鸟_ZH
+2025-09-17 20:49:09,953 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 星穹铁道-中文-砂金_ZH
+2025-09-17 20:49:09,953 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 星穹铁道-中文-符玄_ZH
+2025-09-17 20:49:09,953 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 星穹铁道-中文-缇宁_ZH
+2025-09-17 20:49:09,953 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 星穹铁道-中文-缇安_ZH
+2025-09-17 20:49:09,953 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 星穹铁道-中文-缇宝_ZH
+2025-09-17 20:49:09,954 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 星穹铁道-中文-艾丝妲_ZH
+2025-09-17 20:49:09,954 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 星穹铁道-中文-花火_ZH
+2025-09-17 20:49:09,954 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 星穹铁道-中文-藿藿_ZH
+2025-09-17 20:49:09,954 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 星穹铁道-中文-镜流_ZH
+2025-09-17 20:49:09,954 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 星穹铁道-中文-阮•梅_ZH
+2025-09-17 20:49:09,954 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 星穹铁道-中文-风堇_ZH
+2025-09-17 20:49:09,954 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 星穹铁道-中文-飞霄_ZH
+2025-09-17 20:49:09,954 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 星穹铁道-中文-黄泉_ZH
+2025-09-17 20:49:09,956 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 星穹铁道-中文-黑塔_ZH
+2025-09-17 20:49:09,956 - tools.character_db - INFO - character_db.py:137 - import_models_to_database - 导入模型: 星穹铁道-中文-黑天鹅_ZH
+2025-09-17 20:49:09,963 - tools.character_db - INFO - character_db.py:140 - import_models_to_database - 成功导入 128 个模型到数据库
+2025-09-17 20:49:24,185 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 1 的性别为: 男
+2025-09-17 20:49:28,560 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 2 的性别为: 女
+2025-09-17 20:49:40,184 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 3 的性别为: 男
+2025-09-17 20:49:49,511 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 4 的性别为: 女
+2025-09-17 20:50:02,329 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 5 的性别为: 女
+2025-09-17 20:50:08,184 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 6 的性别为: 女
+2025-09-17 20:50:15,991 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 7 的性别为: 女
+2025-09-17 20:50:26,221 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 8 的性别为: 男
+2025-09-17 20:50:34,012 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 9 的性别为: 女
+2025-09-17 20:50:37,828 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 10 的性别为: 女
+2025-09-17 20:50:42,889 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 11 的性别为: 女
+2025-09-17 20:50:46,129 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 12 的性别为: 女
+2025-09-17 20:50:55,591 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 13 的性别为: 女
+2025-09-17 20:51:06,332 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 14 的性别为: 男
+2025-09-17 20:51:09,970 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 15 的性别为: 女
+2025-09-17 20:51:13,277 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 16 的性别为: 女
+2025-09-17 20:51:17,250 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 17 的性别为: 男
+2025-09-17 20:51:21,330 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 18 的性别为: 女
+2025-09-17 20:51:24,714 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 19 的性别为: 男
+2025-09-17 20:51:35,507 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 20 的性别为: 男
+2025-09-17 20:51:39,683 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 21 的性别为: 男
+2025-09-17 20:51:42,594 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 22 的性别为: 女
+2025-09-17 20:51:46,106 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 23 的性别为: 女
+2025-09-17 20:51:50,643 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 24 的性别为: 男
+2025-09-17 20:51:53,762 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 25 的性别为: 女
+2025-09-17 20:51:58,738 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 26 的性别为: 女
+2025-09-17 20:52:01,759 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 27 的性别为: 女
+2025-09-17 20:52:04,996 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 28 的性别为: 女
+2025-09-17 20:52:08,820 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 29 的性别为: 女
+2025-09-17 20:52:11,552 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 30 的性别为: 女
+2025-09-17 20:52:20,639 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 31 的性别为: 女
+2025-09-17 20:52:23,277 - tools.character_db - INFO - character_db.py:140 - import_models_to_database - 成功导入 0 个模型到数据库
+2025-09-17 20:52:50,667 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 32 的性别为: 女
+2025-09-17 20:52:57,962 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 33 的性别为: 女
+2025-09-17 20:53:28,161 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 128 的性别为: 女
+2025-09-17 20:53:32,836 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 127 的性别为: 女
+2025-09-17 20:53:36,546 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 126 的性别为: 女
+2025-09-17 20:53:40,244 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 125 的性别为: 女
+2025-09-17 20:53:43,952 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 124 的性别为: 女
+2025-09-17 20:53:48,312 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 123 的性别为: 女
+2025-09-17 20:53:51,430 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 122 的性别为: 女
+2025-09-17 20:53:54,643 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 121 的性别为: 女
+2025-09-17 20:53:58,755 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 120 的性别为: 女
+2025-09-17 20:54:09,556 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 119 的性别为: 女
+2025-09-17 20:54:12,782 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 118 的性别为: 女
+2025-09-17 20:54:15,949 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 117 的性别为: 女
+2025-09-17 20:54:19,474 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 116 的性别为: 女
+2025-09-17 20:54:23,849 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 115 的性别为: 女
+2025-09-17 20:54:27,122 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 114 的性别为: 男
+2025-09-17 20:54:30,901 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 113 的性别为: 女
+2025-09-17 20:54:34,687 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 112 的性别为: 男
+2025-09-17 20:54:38,913 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 111 的性别为: 女
+2025-09-17 20:54:42,745 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 110 的性别为: 男
+2025-09-17 20:54:46,112 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 109 的性别为: 女
+2025-09-17 20:54:49,784 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 108 的性别为: 女
+2025-09-17 20:54:52,780 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 107 的性别为: 男
+2025-09-17 20:54:57,457 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 106 的性别为: 男
+2025-09-17 20:55:12,113 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 105 的性别为: 女
+2025-09-17 20:55:45,442 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 104 的性别为: 女
+2025-09-17 20:55:48,958 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 103 的性别为: 女
+2025-09-17 20:55:53,815 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 102 的性别为: 女
+2025-09-17 20:55:58,104 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 101 的性别为: 男
+2025-09-17 20:56:01,814 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 100 的性别为: 男
+2025-09-17 20:56:06,241 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 99 的性别为: 女
+2025-09-17 20:56:10,789 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 98 的性别为: 女
+2025-09-17 20:56:15,544 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 97 的性别为: 男
+2025-09-17 20:56:18,576 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 96 的性别为: 女
+2025-09-17 20:56:21,910 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 95 的性别为: 男
+2025-09-17 20:56:24,629 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 94 的性别为: 男
+2025-09-17 20:56:29,432 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 93 的性别为: 女
+2025-09-17 20:56:32,532 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 92 的性别为: 男
+2025-09-17 20:56:35,147 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 91 的性别为: 男
+2025-09-17 20:56:38,525 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 90 的性别为: 女
+2025-09-17 20:56:43,729 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 89 的性别为: 女
+2025-09-17 20:56:47,085 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 88 的性别为: 男
+2025-09-17 20:56:50,356 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 87 的性别为: 男
+2025-09-17 20:56:53,652 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 86 的性别为: 男
+2025-09-17 20:56:57,755 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 85 的性别为: 男
+2025-09-17 20:57:00,627 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 84 的性别为: 男
+2025-09-17 20:57:03,646 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 83 的性别为: 男
+2025-09-17 20:57:07,450 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 82 的性别为: 男
+2025-09-17 20:57:10,762 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 81 的性别为: 女
+2025-09-17 20:57:13,241 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 80 的性别为: 男
+2025-09-17 20:57:16,122 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 79 的性别为: 男
+2025-09-17 20:57:22,419 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 78 的性别为: 男
+2025-09-17 20:57:36,041 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 77 的性别为: 女
+2025-09-17 20:57:39,036 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 76 的性别为: 女
+2025-09-17 20:57:41,985 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 75 的性别为: 男
+2025-09-17 20:57:45,932 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 74 的性别为: 女
+2025-09-17 20:57:49,617 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 73 的性别为: 女
+2025-09-17 20:57:52,489 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 72 的性别为: 女
+2025-09-17 20:57:55,784 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 71 的性别为: 女
+2025-09-17 20:57:58,664 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 70 的性别为: 女
+2025-09-17 20:58:03,217 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 69 的性别为: 女
+2025-09-17 20:58:07,296 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 68 的性别为: 男
+2025-09-17 20:58:11,304 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 67 的性别为: 女
+2025-09-17 20:58:13,940 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 66 的性别为: 男
+2025-09-17 20:58:17,171 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 66 的性别为: 女
+2025-09-17 20:58:20,383 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 65 的性别为: 女
+2025-09-17 20:58:24,543 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 64 的性别为: 男
+2025-09-17 20:58:29,919 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 63 的性别为: 女
+2025-09-17 20:58:32,693 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 62 的性别为: 男
+2025-09-17 20:58:35,967 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 61 的性别为: 男
+2025-09-17 20:58:38,743 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 60 的性别为: 女
+2025-09-17 20:58:43,405 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 59 的性别为: 女
+2025-09-17 20:58:47,371 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 58 的性别为: 女
+2025-09-17 20:58:50,181 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 57 的性别为: 女
+2025-09-17 20:58:57,995 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 56 的性别为: 女
+2025-09-17 20:59:03,537 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 55 的性别为: 男
+2025-09-17 20:59:07,294 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 54 的性别为: 女
+2025-09-17 20:59:27,286 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 53 的性别为: 女
+2025-09-17 20:59:32,647 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 52 的性别为: 女
+2025-09-17 20:59:38,661 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 51 的性别为: 女
+2025-09-17 20:59:43,724 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 50 的性别为: 女
+2025-09-17 20:59:57,059 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 49 的性别为: 男
+2025-09-17 21:01:23,992 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 48 的性别为: 男
+2025-09-17 21:01:28,802 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 47 的性别为: 女
+2025-09-17 21:01:43,729 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 46 的性别为: 女
+2025-09-17 21:01:47,526 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 45 的性别为: 男
+2025-09-17 21:01:57,053 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 44 的性别为: 女
+2025-09-17 21:02:01,570 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 43 的性别为: 女
+2025-09-17 21:02:04,620 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 41 的性别为: 男
+2025-09-17 21:02:08,100 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 40 的性别为: 女
+2025-09-17 21:02:14,135 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 39 的性别为: 未知
+2025-09-17 21:02:20,696 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 38 的性别为: 男
+2025-09-17 21:02:25,379 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 37 的性别为: 男
+2025-09-17 21:02:28,887 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 36 的性别为: 女
+2025-09-17 21:02:34,120 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 35 的性别为: 女
+2025-09-17 21:02:38,684 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 34 的性别为: 女
+2025-09-17 21:10:04,755 - tools.character_db - INFO - character_db.py:87 - init_database - 角色数据库初始化完成
+2025-09-17 21:10:05,582 - tools.character_db - INFO - character_db.py:87 - init_database - 角色数据库初始化完成
+2025-09-17 21:16:25,510 - tools.character_db - INFO - character_db.py:87 - init_database - 角色数据库初始化完成
+2025-09-17 21:16:26,347 - tools.character_db - INFO - character_db.py:87 - init_database - 角色数据库初始化完成
+2025-09-17 21:16:57,696 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 42 的性别为: 男
+2025-09-17 21:39:11,002 - tools.character_db - INFO - character_db.py:87 - init_database - 角色数据库初始化完成
+2025-09-17 21:56:57,457 - tools.character_db - INFO - character_db.py:87 - init_database - 角色数据库初始化完成
+2025-09-17 22:16:04,776 - tools.character_db - INFO - character_db.py:87 - init_database - 角色数据库初始化完成
+2025-09-17 22:16:05,551 - tools.character_db - INFO - character_db.py:87 - init_database - 角色数据库初始化完成
+2025-09-17 22:19:42,456 - tools.character_db - INFO - character_db.py:87 - init_database - 角色数据库初始化完成
+2025-09-17 22:19:43,301 - tools.character_db - INFO - character_db.py:87 - init_database - 角色数据库初始化完成
+2025-09-17 22:34:24,254 - tools.character_db - INFO - character_db.py:87 - init_database - 角色数据库初始化完成
+2025-09-17 22:34:28,624 - tools.character_db - INFO - character_db.py:87 - init_database - 角色数据库初始化完成
+2025-09-17 22:34:34,691 - tools.character_db - INFO - character_db.py:87 - init_database - 角色数据库初始化完成
+2025-09-17 22:36:31,938 - tools.character_db - INFO - character_db.py:87 - init_database - 角色数据库初始化完成
+2025-09-17 22:46:43,458 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 117 的性别为: 未知
+2025-09-17 22:46:48,317 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 116 的性别为: 未知
+2025-09-17 22:46:53,509 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 115 的性别为: 未知
+2025-09-17 22:46:57,002 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 114 的性别为: 未知
+2025-09-17 22:47:01,813 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 112 的性别为: 未知
+2025-09-17 22:47:07,137 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 110 的性别为: 未知
+2025-09-17 22:47:12,334 - tools.character_db - INFO - character_db.py:202 - update_model_gender - 更新模型ID 109 的性别为: 未知
+2025-09-17 22:47:28,478 - tools.character_db - INFO - character_db.py:87 - init_database - 角色数据库初始化完成
+2025-09-17 22:47:29,327 - tools.character_db - INFO - character_db.py:87 - init_database - 角色数据库初始化完成

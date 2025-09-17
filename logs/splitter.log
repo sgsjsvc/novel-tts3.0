@@ -1,0 +1,111 @@
+2025-09-13 20:32:34,914 - ERROR - base_events - Task exception was never retrieved
+future: <Task finished name='Task-3' coro=<log_worker() done, defined at D:\AnLin\Desktop\novel-tts2.0\tools\gemini_service.py:173> exception=RuntimeError("Task <Task pending name='Task-3' coro=<log_worker() running at D:\\AnLin\\Desktop\\novel-tts2.0\\tools\\gemini_service.py:176>> got Future <Future pending> attached to a different loop")>
+Traceback (most recent call last):
+  File "D:\AnLin\Desktop\novel-tts2.0\tools\gemini_service.py", line 176, in log_worker
+    account_id, prompt, answer = await log_queue.get()
+  File "D:\Python3.97\lib\asyncio\queues.py", line 166, in get
+    await getter
+RuntimeError: Task <Task pending name='Task-3' coro=<log_worker() running at D:\AnLin\Desktop\novel-tts2.0\tools\gemini_service.py:176>> got Future <Future pending> attached to a different loop
+2025-09-13 20:32:34,924 - ERROR - base_events - Task exception was never retrieved
+future: <Task finished name='Task-5' coro=<worker() done, defined at D:\AnLin\Desktop\novel-tts2.0\tools\gemini_service.py:341> exception=RuntimeError("Task <Task pending name='Task-5' coro=<worker() running at D:\\AnLin\\Desktop\\novel-tts2.0\\tools\\gemini_service.py:343>> got Future <Future pending> attached to a different loop")>
+Traceback (most recent call last):
+  File "D:\AnLin\Desktop\novel-tts2.0\tools\gemini_service.py", line 343, in worker
+    prompt, fut, model = await task_queue.get()
+  File "D:\Python3.97\lib\asyncio\queues.py", line 166, in get
+    await getter
+RuntimeError: Task <Task pending name='Task-5' coro=<worker() running at D:\AnLin\Desktop\novel-tts2.0\tools\gemini_service.py:343>> got Future <Future pending> attached to a different loop
+2025-09-13 20:32:34,924 - ERROR - base_events - Task exception was never retrieved
+future: <Task finished name='Task-6' coro=<worker() done, defined at D:\AnLin\Desktop\novel-tts2.0\tools\gemini_service.py:341> exception=RuntimeError("Task <Task pending name='Task-6' coro=<worker() running at D:\\AnLin\\Desktop\\novel-tts2.0\\tools\\gemini_service.py:343>> got Future <Future pending> attached to a different loop")>
+Traceback (most recent call last):
+  File "D:\AnLin\Desktop\novel-tts2.0\tools\gemini_service.py", line 343, in worker
+    prompt, fut, model = await task_queue.get()
+  File "D:\Python3.97\lib\asyncio\queues.py", line 166, in get
+    await getter
+RuntimeError: Task <Task pending name='Task-6' coro=<worker() running at D:\AnLin\Desktop\novel-tts2.0\tools\gemini_service.py:343>> got Future <Future pending> attached to a different loop
+2025-09-13 20:32:34,926 - ERROR - base_events - Task exception was never retrieved
+future: <Task finished name='Task-7' coro=<worker() done, defined at D:\AnLin\Desktop\novel-tts2.0\tools\gemini_service.py:341> exception=RuntimeError("Task <Task pending name='Task-7' coro=<worker() running at D:\\AnLin\\Desktop\\novel-tts2.0\\tools\\gemini_service.py:343>> got Future <Future pending> attached to a different loop")>
+Traceback (most recent call last):
+  File "D:\AnLin\Desktop\novel-tts2.0\tools\gemini_service.py", line 343, in worker
+    prompt, fut, model = await task_queue.get()
+  File "D:\Python3.97\lib\asyncio\queues.py", line 166, in get
+    await getter
+RuntimeError: Task <Task pending name='Task-7' coro=<worker() running at D:\AnLin\Desktop\novel-tts2.0\tools\gemini_service.py:343>> got Future <Future pending> attached to a different loop
+2025-09-13 20:32:34,926 - ERROR - base_events - Task exception was never retrieved
+future: <Task finished name='Task-8' coro=<worker() done, defined at D:\AnLin\Desktop\novel-tts2.0\tools\gemini_service.py:341> exception=RuntimeError("Task <Task pending name='Task-8' coro=<worker() running at D:\\AnLin\\Desktop\\novel-tts2.0\\tools\\gemini_service.py:343>> got Future <Future pending> attached to a different loop")>
+Traceback (most recent call last):
+  File "D:\AnLin\Desktop\novel-tts2.0\tools\gemini_service.py", line 343, in worker
+    prompt, fut, model = await task_queue.get()
+  File "D:\Python3.97\lib\asyncio\queues.py", line 166, in get
+    await getter
+RuntimeError: Task <Task pending name='Task-8' coro=<worker() running at D:\AnLin\Desktop\novel-tts2.0\tools\gemini_service.py:343>> got Future <Future pending> attached to a different loop
+2025-09-13 20:32:34,929 - ERROR - base_events - Task exception was never retrieved
+future: <Task finished name='Task-9' coro=<worker() done, defined at D:\AnLin\Desktop\novel-tts2.0\tools\gemini_service.py:341> exception=RuntimeError("Task <Task pending name='Task-9' coro=<worker() running at D:\\AnLin\\Desktop\\novel-tts2.0\\tools\\gemini_service.py:343>> got Future <Future pending> attached to a different loop")>
+Traceback (most recent call last):
+  File "D:\AnLin\Desktop\novel-tts2.0\tools\gemini_service.py", line 343, in worker
+    prompt, fut, model = await task_queue.get()
+  File "D:\Python3.97\lib\asyncio\queues.py", line 166, in get
+    await getter
+RuntimeError: Task <Task pending name='Task-9' coro=<worker() running at D:\AnLin\Desktop\novel-tts2.0\tools\gemini_service.py:343>> got Future <Future pending> attached to a different loop
+2025-09-13 20:32:34,929 - ERROR - base_events - Task exception was never retrieved
+future: <Task finished name='Task-10' coro=<worker() done, defined at D:\AnLin\Desktop\novel-tts2.0\tools\gemini_service.py:341> exception=RuntimeError("Task <Task pending name='Task-10' coro=<worker() running at D:\\AnLin\\Desktop\\novel-tts2.0\\tools\\gemini_service.py:343>> got Future <Future pending> attached to a different loop")>
+Traceback (most recent call last):
+  File "D:\AnLin\Desktop\novel-tts2.0\tools\gemini_service.py", line 343, in worker
+    prompt, fut, model = await task_queue.get()
+  File "D:\Python3.97\lib\asyncio\queues.py", line 166, in get
+    await getter
+RuntimeError: Task <Task pending name='Task-10' coro=<worker() running at D:\AnLin\Desktop\novel-tts2.0\tools\gemini_service.py:343>> got Future <Future pending> attached to a different loop
+2025-09-13 20:32:34,934 - ERROR - base_events - Task exception was never retrieved
+future: <Task finished name='Task-11' coro=<worker() done, defined at D:\AnLin\Desktop\novel-tts2.0\tools\gemini_service.py:341> exception=RuntimeError("Task <Task pending name='Task-11' coro=<worker() running at D:\\AnLin\\Desktop\\novel-tts2.0\\tools\\gemini_service.py:343>> got Future <Future pending> attached to a different loop")>
+Traceback (most recent call last):
+  File "D:\AnLin\Desktop\novel-tts2.0\tools\gemini_service.py", line 343, in worker
+    prompt, fut, model = await task_queue.get()
+  File "D:\Python3.97\lib\asyncio\queues.py", line 166, in get
+    await getter
+RuntimeError: Task <Task pending name='Task-11' coro=<worker() running at D:\AnLin\Desktop\novel-tts2.0\tools\gemini_service.py:343>> got Future <Future pending> attached to a different loop
+2025-09-13 20:32:34,934 - ERROR - base_events - Task exception was never retrieved
+future: <Task finished name='Task-12' coro=<worker() done, defined at D:\AnLin\Desktop\novel-tts2.0\tools\gemini_service.py:341> exception=RuntimeError("Task <Task pending name='Task-12' coro=<worker() running at D:\\AnLin\\Desktop\\novel-tts2.0\\tools\\gemini_service.py:343>> got Future <Future pending> attached to a different loop")>
+Traceback (most recent call last):
+  File "D:\AnLin\Desktop\novel-tts2.0\tools\gemini_service.py", line 343, in worker
+    prompt, fut, model = await task_queue.get()
+  File "D:\Python3.97\lib\asyncio\queues.py", line 166, in get
+    await getter
+RuntimeError: Task <Task pending name='Task-12' coro=<worker() running at D:\AnLin\Desktop\novel-tts2.0\tools\gemini_service.py:343>> got Future <Future pending> attached to a different loop
+2025-09-13 20:47:34,753 - ERROR - base_events - Task exception was never retrieved
+future: <Task finished name='Task-4' coro=<log_cleaner() done, defined at D:\AnLin\Desktop\novel-tts2.0\tools\gemini_service.py:195> exception=NameError("name 'logging' is not defined")>
+Traceback (most recent call last):
+  File "D:\AnLin\Desktop\novel-tts2.0\tools\gemini_service.py", line 206, in log_cleaner
+    logging.info(f"已清理 {retention_days} 天前的日志（截止 {cutoff_date}）")
+NameError: name 'logging' is not defined
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\AnLin\Desktop\novel-tts2.0\tools\gemini_service.py", line 208, in log_cleaner
+    logging.error(f"日志清理失败: {e}", exc_info=True)
+NameError: name 'logging' is not defined
+2025-09-13 20:50:26,183 - INFO - gemini_service - 已清理 7 天前的日志（截止 2025-09-06 12:50:26）
+2025-09-13 20:51:06,317 - INFO - gemini_service - 已清理 7 天前的日志（截止 2025-09-06 12:51:06）
+2025-09-13 21:05:26,202 - INFO - gemini_service - 已清理 7 天前的日志（截止 2025-09-06 13:05:26）
+2025-09-13 21:17:31,524 - INFO - gemini_service - 已清理 7 天前的日志（截止 2025-09-06 13:17:31）
+2025-09-13 21:19:51,305 - INFO - gemini_service - 已清理 7 天前的日志（截止 2025-09-06 13:19:51）
+2025-09-13 21:20:45,776 - INFO - models - AFC is enabled with max remote calls: 10.
+2025-09-13 21:20:46,513 - INFO - _client - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2025-09-13 21:20:48,522 - INFO - models - AFC is enabled with max remote calls: 10.
+2025-09-13 21:20:48,890 - INFO - _client - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2025-09-13 21:20:52,902 - INFO - models - AFC is enabled with max remote calls: 10.
+2025-09-13 21:20:53,270 - INFO - _client - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2025-09-13 21:21:03,709 - INFO - gemini_service - 已清理 7 天前的日志（截止 2025-09-06 13:21:03）
+2025-09-13 21:21:13,284 - INFO - models - AFC is enabled with max remote calls: 10.
+2025-09-13 21:21:13,972 - INFO - _client - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2025-09-13 21:21:15,983 - INFO - models - AFC is enabled with max remote calls: 10.
+2025-09-13 21:21:16,285 - INFO - _client - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2025-09-13 21:21:20,293 - INFO - models - AFC is enabled with max remote calls: 10.
+2025-09-13 21:21:20,590 - INFO - _client - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2025-09-13 21:21:40,600 - INFO - models - AFC is enabled with max remote calls: 10.
+2025-09-13 21:21:41,233 - INFO - _client - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2025-09-13 21:21:43,249 - INFO - models - AFC is enabled with max remote calls: 10.
+2025-09-13 21:21:43,517 - INFO - _client - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2025-09-13 21:21:47,504 - INFO - models - AFC is enabled with max remote calls: 10.
+2025-09-13 21:21:47,789 - INFO - _client - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2025-09-13 21:21:57,451 - INFO - gemini_service - 已清理 7 天前的日志（截止 2025-09-06 13:21:57）
+2025-09-13 21:25:33,239 - INFO - gemini_service - 已清理 7 天前的日志（截止 2025-09-06 13:25:33）

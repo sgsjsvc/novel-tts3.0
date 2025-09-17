@@ -1,0 +1,33 @@
+2025-09-17 22:27:59,881 - tools.character_json_manager - INFO - character_json_manager.py:243 - extract_names_from_txt_json - 开始从文件提取人物名称: D:\AnLin\Desktop\novel-tts2.0\output\generated_story\练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)\第1章练气抢婚大帝？你觉得你很幽默？（求收藏推荐）.txt
+2025-09-17 22:27:59,889 - tools.character_json_manager - INFO - character_json_manager.py:269 - extract_names_from_txt_json - 文件读取完成，共找到 9 个角色。
+2025-09-17 22:27:59,890 - tools.character_json_manager - INFO - character_json_manager.py:203 - add_novel_character - ✅ 为角色 李战 分配modelname: 原神-中文-重云_ZH (性别: 男)
+2025-09-17 22:27:59,890 - tools.character_json_manager - INFO - character_json_manager.py:298 - extract_names_from_txt_json - ✅ 为角色 李战 分配modelname: 原神-中文-重云_ZH (性别: 男)
+2025-09-17 22:27:59,890 - tools.character_json_manager - WARNING - character_json_manager.py:123 - get_random_character_modelname - ⚠️ 性别='0' 非标准值，从所有模型中随机分配
+2025-09-17 22:27:59,895 - tools.character_json_manager - INFO - character_json_manager.py:203 - add_novel_character - ✅ 为角色 角色 分配modelname: 星穹铁道-中文-白露_ZH (性别: 0)
+2025-09-17 22:27:59,895 - tools.character_json_manager - INFO - character_json_manager.py:298 - extract_names_from_txt_json - ✅ 为角色 角色 分配modelname: 星穹铁道-中文-白露_ZH (性别: 0)
+2025-09-17 22:27:59,900 - tools.character_json_manager - INFO - character_json_manager.py:203 - add_novel_character - ✅ 为角色 叶不凡 分配modelname: 原神-中文-班尼特_ZH (性别: 男)
+2025-09-17 22:27:59,900 - tools.character_json_manager - INFO - character_json_manager.py:298 - extract_names_from_txt_json - ✅ 为角色 叶不凡 分配modelname: 原神-中文-班尼特_ZH (性别: 男)
+2025-09-17 22:27:59,904 - tools.character_json_manager - INFO - character_json_manager.py:203 - add_novel_character - ✅ 为角色 李玄 分配modelname: 原神-中文-空_ZH (性别: 男)
+2025-09-17 22:27:59,904 - tools.character_json_manager - INFO - character_json_manager.py:298 - extract_names_from_txt_json - ✅ 为角色 李玄 分配modelname: 原神-中文-空_ZH (性别: 男)
+2025-09-17 22:27:59,904 - tools.character_json_manager - WARNING - character_json_manager.py:123 - get_random_character_modelname - ⚠️ 性别='0' 非标准值，从所有模型中随机分配
+2025-09-17 22:27:59,908 - tools.character_json_manager - INFO - character_json_manager.py:203 - add_novel_character - ✅ 为角色 宾客 分配modelname: 原神-中文-行秋_ZH (性别: 0)
+2025-09-17 22:27:59,908 - tools.character_json_manager - INFO - character_json_manager.py:298 - extract_names_from_txt_json - ✅ 为角色 宾客 分配modelname: 原神-中文-行秋_ZH (性别: 0)
+2025-09-17 22:27:59,908 - tools.character_json_manager - WARNING - character_json_manager.py:123 - get_random_character_modelname - ⚠️ 性别='0' 非标准值，从所有模型中随机分配
+2025-09-17 22:27:59,913 - tools.character_json_manager - INFO - character_json_manager.py:203 - add_novel_character - ✅ 为角色 在场的人 分配modelname: 原神-中文-基尼奇_ZH (性别: 0)
+2025-09-17 22:27:59,913 - tools.character_json_manager - INFO - character_json_manager.py:298 - extract_names_from_txt_json - ✅ 为角色 在场的人 分配modelname: 原神-中文-基尼奇_ZH (性别: 0)
+2025-09-17 22:27:59,917 - tools.character_json_manager - INFO - character_json_manager.py:203 - add_novel_character - ✅ 为角色 苏婉 分配modelname: 原神-中文-九条裟罗_ZH (性别: 女)
+2025-09-17 22:27:59,917 - tools.character_json_manager - INFO - character_json_manager.py:298 - extract_names_from_txt_json - ✅ 为角色 苏婉 分配modelname: 原神-中文-九条裟罗_ZH (性别: 女)
+2025-09-17 22:27:59,921 - tools.character_json_manager - INFO - character_json_manager.py:203 - add_novel_character - ✅ 为角色 苏笑 分配modelname: 原神-中文-达达利亚_ZH (性别: 男)
+2025-09-17 22:27:59,922 - tools.character_json_manager - INFO - character_json_manager.py:298 - extract_names_from_txt_json - ✅ 为角色 苏笑 分配modelname: 原神-中文-达达利亚_ZH (性别: 男)
+2025-09-17 22:27:59,926 - tools.character_json_manager - INFO - character_json_manager.py:203 - add_novel_character - ✅ 为角色 太龙宗主 分配modelname: 原神-中文-神里绫人_ZH (性别: 男)
+2025-09-17 22:27:59,926 - tools.character_json_manager - INFO - character_json_manager.py:298 - extract_names_from_txt_json - ✅ 为角色 太龙宗主 分配modelname: 原神-中文-神里绫人_ZH (性别: 男)
+2025-09-17 22:27:59,926 - tools.character_json_manager - INFO - character_json_manager.py:304 - extract_names_from_txt_json - ✅ 处理完成，新增 9 个角色到JSON文件
+2025-09-17 22:54:35,371 - tools.character_json_manager - INFO - character_json_manager.py:243 - extract_names_from_txt_json - 开始从文件提取人物名称: D:\AnLin\Desktop\novel-tts2.0\output\generated_story\练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)\第1章练气抢婚大帝？你觉得你很幽默？（求收藏推荐）.txt
+2025-09-17 22:54:35,376 - tools.character_json_manager - INFO - character_json_manager.py:269 - extract_names_from_txt_json - 文件读取完成，共找到 6 个角色。
+2025-09-17 22:54:35,377 - tools.character_json_manager - DEBUG - character_json_manager.py:288 - extract_names_from_txt_json - 角色 李战 已存在于映射中，跳过
+2025-09-17 22:54:35,377 - tools.character_json_manager - DEBUG - character_json_manager.py:288 - extract_names_from_txt_json - 角色 叶不凡 已存在于映射中，跳过
+2025-09-17 22:54:35,377 - tools.character_json_manager - DEBUG - character_json_manager.py:288 - extract_names_from_txt_json - 角色 李玄 已存在于映射中，跳过
+2025-09-17 22:54:35,377 - tools.character_json_manager - DEBUG - character_json_manager.py:288 - extract_names_from_txt_json - 角色 苏婉 已存在于映射中，跳过
+2025-09-17 22:54:35,377 - tools.character_json_manager - DEBUG - character_json_manager.py:288 - extract_names_from_txt_json - 角色 苏笑 已存在于映射中，跳过
+2025-09-17 22:54:35,377 - tools.character_json_manager - DEBUG - character_json_manager.py:288 - extract_names_from_txt_json - 角色 太龙宗主 已存在于映射中，跳过
+2025-09-17 22:54:35,377 - tools.character_json_manager - INFO - character_json_manager.py:304 - extract_names_from_txt_json - ✅ 处理完成，新增 0 个角色到JSON文件

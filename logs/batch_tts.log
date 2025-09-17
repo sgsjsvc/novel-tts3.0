@@ -1,0 +1,468 @@
+2025-09-14 20:27:16,617 - tools.batch_tts - ERROR - batch_tts.py:97 - request_voice_file - 请求异常: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) -> 天武大陆，东域一座小城，李家。
+Traceback (most recent call last):
+  File "D:\Python3.97\lib\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+  File "D:\Python3.97\lib\site-packages\urllib3\connectionpool.py", line 534, in _make_request
+    response = conn.getresponse()
+  File "D:\Python3.97\lib\site-packages\urllib3\connection.py", line 565, in getresponse
+    httplib_response = super().getresponse()
+  File "D:\Python3.97\lib\http\client.py", line 1371, in getresponse
+    response.begin()
+  File "D:\Python3.97\lib\http\client.py", line 319, in begin
+    version, status, reason = self._read_status()
+  File "D:\Python3.97\lib\http\client.py", line 288, in _read_status
+    raise RemoteDisconnected("Remote end closed connection without"
+http.client.RemoteDisconnected: Remote end closed connection without response
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\Python3.97\lib\site-packages\requests\adapters.py", line 644, in send
+    resp = conn.urlopen(
+  File "D:\Python3.97\lib\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+  File "D:\Python3.97\lib\site-packages\urllib3\util\retry.py", line 474, in increment
+    raise reraise(type(error), error, _stacktrace)
+  File "D:\Python3.97\lib\site-packages\urllib3\util\util.py", line 38, in reraise
+    raise value.with_traceback(tb)
+  File "D:\Python3.97\lib\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+  File "D:\Python3.97\lib\site-packages\urllib3\connectionpool.py", line 534, in _make_request
+    response = conn.getresponse()
+  File "D:\Python3.97\lib\site-packages\urllib3\connection.py", line 565, in getresponse
+    httplib_response = super().getresponse()
+  File "D:\Python3.97\lib\http\client.py", line 1371, in getresponse
+    response.begin()
+  File "D:\Python3.97\lib\http\client.py", line 319, in begin
+    version, status, reason = self._read_status()
+  File "D:\Python3.97\lib\http\client.py", line 288, in _read_status
+    raise RemoteDisconnected("Remote end closed connection without"
+urllib3.exceptions.ProtocolError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\AnLin\Desktop\novel-tts2.0\tools\batch_tts.py", line 90, in request_voice_file
+    r = requests.get(url, timeout=20)
+  File "D:\Python3.97\lib\site-packages\requests\api.py", line 73, in get
+    return request("get", url, params=params, **kwargs)
+  File "D:\Python3.97\lib\site-packages\requests\api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+  File "D:\Python3.97\lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+  File "D:\Python3.97\lib\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+  File "D:\Python3.97\lib\site-packages\requests\adapters.py", line 659, in send
+    raise ConnectionError(err, request=request)
+requests.exceptions.ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-09-14 20:27:21,686 - tools.batch_tts - ERROR - batch_tts.py:97 - request_voice_file - 请求异常: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) -> 李家张灯结彩，天上有鹤飞舞，李家子弟面带笑容，迎来宾客。
+Traceback (most recent call last):
+  File "D:\Python3.97\lib\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+  File "D:\Python3.97\lib\site-packages\urllib3\connectionpool.py", line 534, in _make_request
+    response = conn.getresponse()
+  File "D:\Python3.97\lib\site-packages\urllib3\connection.py", line 565, in getresponse
+    httplib_response = super().getresponse()
+  File "D:\Python3.97\lib\http\client.py", line 1371, in getresponse
+    response.begin()
+  File "D:\Python3.97\lib\http\client.py", line 319, in begin
+    version, status, reason = self._read_status()
+  File "D:\Python3.97\lib\http\client.py", line 288, in _read_status
+    raise RemoteDisconnected("Remote end closed connection without"
+http.client.RemoteDisconnected: Remote end closed connection without response
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\Python3.97\lib\site-packages\requests\adapters.py", line 644, in send
+    resp = conn.urlopen(
+  File "D:\Python3.97\lib\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+  File "D:\Python3.97\lib\site-packages\urllib3\util\retry.py", line 474, in increment
+    raise reraise(type(error), error, _stacktrace)
+  File "D:\Python3.97\lib\site-packages\urllib3\util\util.py", line 38, in reraise
+    raise value.with_traceback(tb)
+  File "D:\Python3.97\lib\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+  File "D:\Python3.97\lib\site-packages\urllib3\connectionpool.py", line 534, in _make_request
+    response = conn.getresponse()
+  File "D:\Python3.97\lib\site-packages\urllib3\connection.py", line 565, in getresponse
+    httplib_response = super().getresponse()
+  File "D:\Python3.97\lib\http\client.py", line 1371, in getresponse
+    response.begin()
+  File "D:\Python3.97\lib\http\client.py", line 319, in begin
+    version, status, reason = self._read_status()
+  File "D:\Python3.97\lib\http\client.py", line 288, in _read_status
+    raise RemoteDisconnected("Remote end closed connection without"
+urllib3.exceptions.ProtocolError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\AnLin\Desktop\novel-tts2.0\tools\batch_tts.py", line 90, in request_voice_file
+    r = requests.get(url, timeout=20)
+  File "D:\Python3.97\lib\site-packages\requests\api.py", line 73, in get
+    return request("get", url, params=params, **kwargs)
+  File "D:\Python3.97\lib\site-packages\requests\api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+  File "D:\Python3.97\lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+  File "D:\Python3.97\lib\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+  File "D:\Python3.97\lib\site-packages\requests\adapters.py", line 659, in send
+    raise ConnectionError(err, request=request)
+requests.exceptions.ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-09-17 22:27:59,927 - tools.batch_tts_db - INFO - batch_tts_db.py:161 - process_txt_db - 📖 小说: 练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)
+2025-09-17 22:27:59,927 - tools.batch_tts_db - INFO - batch_tts_db.py:162 - process_txt_db - 📑 章节: 第1章练气抢婚大帝？你觉得你很幽默？（求收藏推荐）
+2025-09-17 22:27:59,935 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:27:59,961 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 天武大陆，东域一座小城，李家。
+2025-09-17 22:27:59,961 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:27:59,964 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 李家张灯结彩，天上有鹤飞舞，李家子弟面带笑容，迎来宾客。
+2025-09-17 22:27:59,965 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:27:59,968 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 今日，是李家李玄和苏家苏婉成婚的日子。
+2025-09-17 22:27:59,968 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:27:59,972 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 李家一处偏僻之地，李玄一身玄衣，坐在椅子上，轻抿一口悟道茶。
+2025-09-17 22:27:59,973 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:27:59,976 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 他略微有些感慨，他要成婚了。
+2025-09-17 22:27:59,977 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:27:59,980 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 没错，他李玄是一个来自地球的穿越者，九千年前，他在那场有关成帝的黑暗动乱中，天骄陨落成雨。
+2025-09-17 22:27:59,980 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:27:59,984 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 他意外成帝。
+2025-09-17 22:27:59,984 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:27:59,987 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 他的实力在历代大帝中也是弱的存在，不过那场成帝劫陨落的强者太多。
+2025-09-17 22:27:59,987 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:27:59,991 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 黑暗禁地中至尊们也损伤惨重。
+2025-09-17 22:27:59,992 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:27:59,995 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 所以，九千年来，李玄也算山中无老虎，猴子称大王。
+2025-09-17 22:27:59,995 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:27:59,998 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 平时逛逛黑暗禁区，看看曾经好友，未成帝前，他也是一个结识无数天骄的人物。
+2025-09-17 22:27:59,999 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:28:00,002 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 按照李玄的想法，他没办法成帝，就抱大腿呗，找一些主角气质的天骄，结识，怎么也能苟下去。
+2025-09-17 22:28:00,002 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:28:00,007 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 说不定还能进入仙界呢，混个元老之位。
+2025-09-17 22:28:00,007 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:28:00,011 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 只能说命运弄人，谁能想到在那个天骄陨落成雨，圣人喋血的时代，他李玄成帝了。
+2025-09-17 22:28:00,011 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:28:00,015 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 只是可惜，九千年过去，他寿元只有一千年了，大限将近，李玄寻找延寿之法，还想探一探成仙路。
+2025-09-17 22:28:00,015 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:28:00,019 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 毫无所得，至于自斩成至尊，进入黑暗禁区，李玄感觉会被黑暗禁区的至尊围殴。
+2025-09-17 22:28:00,019 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:28:00,022 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 毕竟他现在喝的悟道茶都是从禁区里抢来的。
+2025-09-17 22:28:00,023 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:28:00,026 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 思来想去，一万年的寿命，他也不亏，不过来到这个世界，他想留下一些东西，于是回到曾经的李家。
+2025-09-17 22:28:00,026 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:28:00,030 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 选择成婚生子，好好度过晚年。
+2025-09-17 22:28:00,030 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:28:00,034 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 他选定的成婚对象是和李家结交的苏家，苏婉，是一个清冷的女子，貌如天仙。
+2025-09-17 22:28:00,034 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:28:00,039 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 还是一个特殊体质，紫气道体。
+2025-09-17 22:28:00,039 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:28:00,042 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 李玄进入苏家，和苏家老祖商量，助苏家老祖跨入合道，还给了苏家资源人脉，让苏家一跃成为东域有名的家族。
+2025-09-17 22:28:00,043 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:28:00,046 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 同样，他也没有忘记李家，此时李家祖地，几位李家老祖都在闭关，突破。
+2025-09-17 22:28:00,047 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:28:00,050 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 他给李家的路线是低调发展，毕竟他寿元不多，敌人也多，苏家暴露和他的关系太危险。
+2025-09-17 22:28:00,050 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:28:00,054 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 他回到李家，只有几个人知道他的身份，而苏家那边，也只有苏家老祖知晓李玄的修为高深，却也并不知晓他的身份。
+2025-09-17 22:28:00,054 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:28:00,057 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 至于苏婉，几年接触之下，两人情感进展很大，于是便有了这场成婚。
+2025-09-17 22:28:00,057 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:28:00,061 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 李玄自然没有亏待苏婉，灵石送上，功法兵器一一不落，那些东西对李玄来说不算什么。
+2025-09-17 22:28:00,061 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:28:00,064 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 那场大战，他捡的至宝太多了。
+2025-09-17 22:28:00,065 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:28:00,068 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 别人大战，他收尸，收些战利品也是应该的。
+2025-09-17 22:28:00,068 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:28:00,072 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 门外，李家家主李战恭敬的看着李玄，
+2025-09-17 22:28:03,584 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:28:03,589 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 李玄嗯了一声，站起来，今日是他的大婚之日。
+2025-09-17 22:28:03,589 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:28:03,593 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 大婚很快开始，苏家人骑着龙鳞马到来。
+2025-09-17 22:28:03,593 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:28:03,597 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 李玄坐在椅子上，眉毛微挑，有意思，苏家人不对劲。
+2025-09-17 22:28:03,597 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:28:03,600 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 李玄看向苏婉，苏婉脸色冷漠，李玄却能感到一抹激动，苏婉在激动。
+2025-09-17 22:28:03,600 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:28:03,603 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 激动什么？他修为大帝，自然能感觉到苏婉不是为了成婚在激动。
+2025-09-17 22:28:03,604 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:28:03,607 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 李玄手臂撑着下巴，目光玩味，今日看来不能平静。
+2025-09-17 22:28:03,607 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:28:03,611 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 苏婉走向高台，高台周围鲜花美不胜收。
+2025-09-17 22:28:03,611 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:28:03,615 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 到来的宾客送上祝福，议论起来。
+2025-09-17 22:28:14,808 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:28:14,812 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 人群中，一个少年，听着周围的议论，眼神嘲弄。
+2025-09-17 22:28:18,093 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:28:18,097 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 叶不凡心里恨恨说道。
+2025-09-17 22:28:18,097 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:28:18,101 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 一道声音在他脑海响起，
+2025-09-17 22:28:25,848 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:28:25,877 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 叶不凡点头，眼神激动，
+2025-09-17 22:28:29,410 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:28:29,414 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 高台之上，李玄看着苏婉。
+2025-09-17 22:28:29,416 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:28:29,419 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 一声道钟响起，来自圣城的一位中间人笑眯眯问。
+2025-09-17 22:28:33,334 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:28:33,338 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 苏婉还没有说话，一道狂妄声音响起。
+2025-09-17 22:28:39,569 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:28:39,573 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 叶不凡站了出来，他脸上带着笑容，目光含情脉脉，看着苏婉，
+2025-09-17 22:28:49,429 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:28:49,434 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 所有人都懵了，看向叶不凡，有人在抢婚？！
+2025-09-17 22:28:49,434 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:28:49,438 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 有点刺激了！
+2025-09-17 22:28:49,439 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:28:49,452 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 大庭广众之下，众目睽睽，竟然有人抢婚！
+2025-09-17 22:28:49,453 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:28:49,456 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 瞬间李家坐不住了，他们怒视叶不凡，什么人敢抢婚他们李家！
+2025-09-17 22:28:49,456 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:28:49,459 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 一道声音他们脑海响起，是李玄，让他们稍安勿躁。
+2025-09-17 22:28:56,188 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:28:56,193 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 李玄淡淡的道，这个抢婚的叶不凡很古怪，身上还有一个圣者残魂，眼睛也很不凡。
+2025-09-17 22:28:56,193 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:28:56,197 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 更加古怪的是，他身上好像还有天命所在的味道，这是不可能的。
+2025-09-17 22:28:56,197 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:28:56,202 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 成就大帝，才能打破天命，而李玄从来没有在别的地方见过天命。
+2025-09-17 22:28:56,202 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:28:56,206 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 不过就这，就敢来抢婚？
+2025-09-17 22:28:56,206 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:28:56,210 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 他还从来没有见过如此胆大愚蠢之人。
+2025-09-17 22:28:56,210 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:28:56,214 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 练气来抢婚，不知死活！
+2025-09-17 22:28:56,214 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:28:56,218 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 宾客们也笑起来。
+2025-09-17 22:29:06,167 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:29:06,171 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 叶不凡听着议论，冷笑起来，这群人也有眼无珠。
+2025-09-17 22:29:06,172 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:29:06,177 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 根本不知道他的来历已经强大！
+2025-09-17 22:29:06,178 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:29:06,182 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 他双目出现重瞳，大声道，
+2025-09-17 22:29:09,706 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:29:09,732 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 在场寂静一瞬，苏婉感动不已。
+2025-09-17 22:29:09,732 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:29:09,736 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 看着叶不凡那双重瞳，在场的人想了起来。
+2025-09-17 22:29:30,677 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:29:30,681 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 人们吃惊，目光带着可怜，看向李玄。
+2025-09-17 22:29:30,681 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:29:30,685 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 竟然是叶不凡在抢婚，李玄李家可是丢脸了。
+2025-09-17 22:29:30,685 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:29:30,689 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 叶不凡听着周围的震惊声，得意洋洋，他可是重瞳叶不凡！
+2025-09-17 22:29:30,689 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:29:30,693 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 叶不凡深情的看着苏婉，
+2025-09-17 22:29:33,984 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:29:33,988 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 李玄目光平静，看向苏婉，
+2025-09-17 22:29:37,128 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:29:37,154 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 李玄语气温和，甚至笑了起来。
+2025-09-17 22:29:37,154 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:29:37,169 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 苏家和李家交好，但是，李玄已经动了杀心，他李玄是一位大帝，也是经过无数杀戮的。
+2025-09-17 22:29:37,169 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:29:37,173 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 敢在他大婚之日抢婚，这就是找死。
+2025-09-17 22:29:37,174 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:29:37,177 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 苏婉深吸一口气，目光含情带泪，在叶不凡出现的那一刻，她就感动不已，此刻，苏婉站了出来，丢掉头上的凤冠。
+2025-09-17 22:29:41,020 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:29:41,048 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 苏婉为自己感动，她看向李玄，
+2025-09-17 22:29:57,911 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:29:57,915 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 苏婉看着李玄，心中痛快，对着叶不凡露出一抹美艳的微笑。
+2025-09-17 22:29:57,916 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:29:57,936 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 她从没有对李玄这样笑过，因为她认为李玄不配。
+2025-09-17 22:29:57,936 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:29:57,940 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 李玄脸色平静，人们可怜看着李玄，惨，这也太惨了。
+2025-09-17 22:30:01,185 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:30:01,189 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 李玄平淡的问。
+2025-09-17 22:30:01,190 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:30:01,207 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 苏婉感觉到一丝不对劲，李玄怎么能这么平静。
+2025-09-17 22:30:01,209 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:30:01,212 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 苏家人迫不及待。
+2025-09-17 22:30:14,421 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:30:14,442 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 苏家家主苏笑捋捋胡子，得意道，
+2025-09-17 22:30:20,988 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:30:20,992 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 他们苏婉现在可是不同了，他们苏家也看不上李家了。
+2025-09-17 22:30:20,992 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:30:20,996 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 他们苏家人脉广，苏婉又是紫气道体。
+2025-09-17 22:30:20,996 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:30:21,000 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 叶不凡他们苏家的女婿更是重瞳！背后还有圣地存在！
+2025-09-17 22:30:21,001 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:30:21,004 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 李玄玩味一笑，
+2025-09-17 22:30:37,004 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:30:37,008 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 一个人站出来，是太龙宗的宗主，他站在叶不凡身边，老态龙钟，身上气势却不容小视，是炼虚境。
+2025-09-17 22:30:40,990 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:30:40,997 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 太龙宗主意味深长说，他在威胁。
+2025-09-17 22:30:40,997 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:30:41,002 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 叶不凡叫一声，
+2025-09-17 22:30:43,850 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:30:43,854 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 他没有想到太龙大哥竟然来了，太龙大哥是他根据师尊结识的，他的师尊非常强大，认出了太龙大哥身上的伤。
+2025-09-17 22:30:43,854 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:30:43,858 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 叶不凡几句话下来，治疗好了太龙宗主，太龙宗主直接拉着叶不凡结拜。
+2025-09-17 22:30:43,859 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:30:43,862 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 成了结义兄弟。
+2025-09-17 22:30:43,862 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:30:43,866 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 太龙宗主眯着眼，丝毫把李家放在眼里，他可是炼虚，这些天，他一直再为叶不凡护道，这是他的好兄弟。
+2025-09-17 22:30:43,866 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:30:43,870 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 李玄笑了一声，一个炼虚？
+2025-09-17 22:30:47,383 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:30:47,387 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 李战面无表情，看着他们，如同在看死人。
+2025-09-17 22:30:50,703 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:30:50,708 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 李家人无比的愤怒，已经按捺不住。
+2025-09-17 22:30:50,708 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:30:50,712 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 憋屈，屈辱！
+2025-09-17 22:31:00,448 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:31:00,475 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 李家一片愤慨。
+2025-09-17 22:31:00,475 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:31:00,479 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 太龙宗主展示气势，镇压一切，
+2025-09-17 22:31:04,480 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:31:04,484 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 他相信不凡兄弟能打败什么李玄，再不济，还有他暗中出手。
+2025-09-17 22:31:04,485 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:31:04,488 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 叶不凡跳出来，
+2025-09-17 22:31:08,089 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:31:08,104 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 人们摇头，李家完了。
+2025-09-17 22:31:08,105 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:31:08,111 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 竟然有炼虚境为重瞳出手。
+2025-09-17 22:31:08,111 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:31:08,116 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 李玄用小拇指掏了掏耳朵，看着一群人，笑了，
+2025-09-17 22:31:11,583 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:31:11,607 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 李玄说着迈步，
+2025-09-17 22:31:24,168 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:31:24,172 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 这一刻，他身上的气势微动，风云色变，强大的气势汹涌而出，空气似乎都凝固。
+2025-09-17 22:31:24,173 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:31:24,176 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 有人颤颤巍巍惊呼。
+2025-09-17 22:31:30,254 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:31:30,258 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 太龙宗主脸色瞬间变得煞白，血色全无，
+2025-09-17 22:31:33,477 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:31:33,481 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 他不信，他明明没有在李玄身上感应到修为！
+2025-09-17 22:31:33,482 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:31:33,485 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 结果李玄竟然是大能！
+2025-09-17 22:31:33,486 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:31:33,489 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 太龙宗主心里发懵，
+2025-09-17 22:31:36,526 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:31:36,530 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 太龙宗主叫一声，想要缓和气氛。
+2025-09-17 22:31:39,850 - tools.batch_tts_db - WARNING - batch_tts_db.py:67 - get_character_modelname_from_json - 角色 '旁白' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:31:39,855 - tools.batch_tts_db - ERROR - batch_tts_db.py:136 - request_voice_file - TTS合成失败: 参数错误 -> 文本: 李玄伸出小拇指，按下，啪叽，瞬间，太龙宗主身体爆开，只剩下一个头颅。
+2025-09-17 22:31:39,855 - tools.batch_tts_db - INFO - batch_tts_db.py:192 - process_txt_db - 语音生成完成: 成功 65/176, 失败 111/176
+2025-09-17 22:54:35,378 - tools.batch_tts_db - INFO - batch_tts_db.py:169 - process_txt_db - 📖 小说: 练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)
+2025-09-17 22:54:35,378 - tools.batch_tts_db - INFO - batch_tts_db.py:170 - process_txt_db - 📑 章节: 第1章练气抢婚大帝？你觉得你很幽默？（求收藏推荐）
+2025-09-17 22:54:35,380 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 22:54:44,794 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 22:54:49,193 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 22:54:53,163 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 22:54:56,970 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 22:55:00,195 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 22:55:05,091 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 22:55:08,149 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 22:55:12,322 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 22:55:15,996 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 22:55:19,838 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 22:55:23,861 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 22:55:27,835 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 22:55:31,269 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 22:55:35,831 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 22:55:40,211 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 22:55:44,307 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 22:55:47,981 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 22:55:51,972 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 22:55:55,290 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 22:55:59,557 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 22:56:02,849 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 22:56:07,751 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 22:56:11,703 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 22:56:15,756 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 22:56:20,343 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 22:56:24,350 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 22:56:28,394 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 22:56:31,628 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 22:56:35,415 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 22:56:42,684 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 22:56:46,516 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 22:56:50,462 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 22:56:54,536 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 22:56:58,589 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 22:57:02,935 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 22:57:07,219 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 22:57:11,310 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 22:57:25,215 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 22:57:32,621 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 22:57:36,033 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 22:57:39,368 - tools.batch_tts_db - WARNING - batch_tts_db.py:72 - get_character_modelname_from_json - 角色 '师尊' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:57:43,644 - tools.batch_tts_db - WARNING - batch_tts_db.py:72 - get_character_modelname_from_json - 角色 '师尊' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:57:47,009 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 22:57:53,572 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 22:57:57,796 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 22:58:01,251 - tools.batch_tts_db - WARNING - batch_tts_db.py:72 - get_character_modelname_from_json - 角色 '中间人' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 22:58:05,290 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 22:58:11,848 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 22:58:25,448 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 22:58:29,116 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 22:58:32,504 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 22:58:35,790 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 22:58:39,653 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 22:58:50,157 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 22:58:54,178 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 22:58:58,266 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 22:59:02,259 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 22:59:05,399 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 22:59:08,955 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 22:59:12,214 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 22:59:25,560 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 22:59:29,323 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 22:59:32,809 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 22:59:39,577 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 22:59:43,733 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 23:00:07,961 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 23:00:11,329 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 23:00:14,987 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 23:00:18,884 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 23:00:25,474 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 23:00:32,235 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 23:00:35,510 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 23:00:39,490 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 23:00:42,818 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 23:00:50,945 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 23:01:11,330 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 23:01:15,699 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 23:01:19,067 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 23:01:26,227 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 23:01:29,693 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 23:01:33,554 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 23:01:36,952 - tools.batch_tts_db - WARNING - batch_tts_db.py:72 - get_character_modelname_from_json - 角色 '苏家人' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 23:01:40,509 - tools.batch_tts_db - WARNING - batch_tts_db.py:72 - get_character_modelname_from_json - 角色 '苏家人' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 23:01:44,204 - tools.batch_tts_db - WARNING - batch_tts_db.py:72 - get_character_modelname_from_json - 角色 '苏家人' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 23:01:47,367 - tools.batch_tts_db - WARNING - batch_tts_db.py:72 - get_character_modelname_from_json - 角色 '苏家人' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 23:01:50,712 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 23:02:01,026 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 23:02:04,949 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 23:02:08,367 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 23:02:12,329 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 23:02:25,076 - tools.batch_tts_db - WARNING - batch_tts_db.py:72 - get_character_modelname_from_json - 角色 '苏家人' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 23:02:28,807 - tools.batch_tts_db - WARNING - batch_tts_db.py:72 - get_character_modelname_from_json - 角色 '苏家人' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 23:02:32,013 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 23:02:39,979 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 23:02:43,665 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 23:02:49,622 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 23:02:54,152 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 23:02:58,159 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 23:03:01,664 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 23:03:06,234 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 23:03:09,408 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 23:03:16,580 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 23:03:23,321 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 23:03:26,682 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 23:03:30,326 - tools.batch_tts_db - WARNING - batch_tts_db.py:72 - get_character_modelname_from_json - 角色 '李家人' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 23:03:33,664 - tools.batch_tts_db - WARNING - batch_tts_db.py:72 - get_character_modelname_from_json - 角色 '李家人' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 23:03:36,619 - tools.batch_tts_db - WARNING - batch_tts_db.py:72 - get_character_modelname_from_json - 角色 '李家人' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 23:03:40,013 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 23:03:43,212 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 23:03:51,006 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 23:03:54,973 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 23:04:01,995 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 23:04:05,230 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 23:04:08,509 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 23:04:16,083 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 23:04:31,802 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 23:04:35,833 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 23:04:39,069 - tools.batch_tts_db - WARNING - batch_tts_db.py:72 - get_character_modelname_from_json - 角色 '未知' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 23:04:42,013 - tools.batch_tts_db - WARNING - batch_tts_db.py:72 - get_character_modelname_from_json - 角色 '未知' 在小说 '练气抢婚大帝，你觉得你很幽默？(咆哮的墨竹)' 中未找到，使用默认旁白模型
+2025-09-17 23:04:45,388 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 23:04:52,129 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 23:04:55,734 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 23:04:59,339 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 23:05:05,729 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 23:05:12,224 - tools.batch_tts_db - DEBUG - batch_tts_db.py:66 - get_character_modelname_from_json - 使用旁白默认模型: 原神-中文-旁白_ZH
+2025-09-17 23:05:16,542 - tools.batch_tts_db - INFO - batch_tts_db.py:200 - process_txt_db - 语音生成完成: 成功 176/176, 失败 0/176
